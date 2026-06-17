@@ -1,0 +1,12 @@
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\bin\Debug\1234.exe.config
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\bin\Debug\1234.exe
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\bin\Debug\1234.pdb
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\obj\Debug\1234.csproj.AssemblyReference.cache
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\obj\Debug\_1234.Form1.resources
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\obj\Debug\_1234.Form2.resources
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\obj\Debug\_1234.Properties.Resources.resources
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\obj\Debug\1234.csproj.GenerateResource.cache
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\obj\Debug\1234.csproj.CoreCompileInputs.cache
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\obj\Debug\1234.exe
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\obj\Debug\1234.pdb
+C:\Users\ukolo\OneDrive\Desktop\1234\1234\obj\Debug\_1234.Form3.resources
